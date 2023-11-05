@@ -1,5 +1,7 @@
 1. Header 1
-   - Code Block 1`def hello_world():
+   - Code Block 1` 
+```python
+def hello_world():
     print("Hello, World!")
 `
 
