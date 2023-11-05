@@ -1,5 +1,6 @@
 1. insert
-`router.get('/', (req, res) => {
+```python
+router.get('/', (req, res) => {
     const query = 'SELECT * FROM EducationalResources';
     pool.getConnection((err, connection) => {
     if (err) {
