@@ -1,4 +1,4 @@
-1. insert
+# insert
 ```python
 router.get('/', (req, res) => {
     const query = 'SELECT * FROM EducationalResources';
@@ -22,7 +22,7 @@ router.get('/', (req, res) => {
 ```
 ***
 
-2. search
+# search
 ```python
 router.get('/', (req, res) => {
     const query = 'SELECT * FROM EducationalResources';
@@ -43,6 +43,5 @@ router.get('/', (req, res) => {
     });
     });
 });
-
-***
 ```
+***
