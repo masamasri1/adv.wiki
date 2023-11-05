@@ -19,7 +19,7 @@ router.get('/', (req, res) => {
     });
     });
 });
-`
+```python
 2. search
 `router.get('/', (req, res) => {
     const query = 'SELECT * FROM EducationalResources';
