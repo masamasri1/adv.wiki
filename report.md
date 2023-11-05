@@ -19,9 +19,9 @@ router.get('/', (req, res) => {
     });
     });
 });
-
-***
 ```
+***
+
 2. search
 ```python
 router.get('/', (req, res) => {
