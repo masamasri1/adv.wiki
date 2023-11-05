@@ -1,14 +1,7 @@
-## Header 1
-`
+# Header 1
+Some text under Header 1
+
 ```python
-def code_block_1():
-    # Your code here for Code Block 1
-    pass
-`
-## Header 1
-`
-```python
-def code_block_1():
-    # Your code here for Code Block 1
-    pass
-`
+print("Code for Header 1")
+
+# Header 2
