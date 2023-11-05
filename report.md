@@ -23,7 +23,8 @@ router.get('/', (req, res) => {
 ***
 ```
 2. search
-`router.get('/', (req, res) => {
+```python
+router.get('/', (req, res) => {
     const query = 'SELECT * FROM EducationalResources';
     pool.getConnection((err, connection) => {
     if (err) {
@@ -42,4 +43,6 @@ router.get('/', (req, res) => {
     });
     });
 });
-`
+
+***
+```
