@@ -19,9 +19,9 @@ router.get('/', (req, res) => {
     });
     });
 });
-`
-`
-`
+
+***
+```
 2. search
 `router.get('/', (req, res) => {
     const query = 'SELECT * FROM EducationalResources';
